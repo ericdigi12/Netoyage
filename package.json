@@ -1,0 +1,14 @@
+{
+  "name": "marrakech-auxiliaire-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp prise de rendez-vous Marrakech Auxiliaire",
+  "main": "bot.ts",
+  "scripts": {
+    "start": "bp dev",
+    "deploy": "bp deploy"
+  },
+  "dependencies": {
+    "@botpress/sdk": "latest",
+    "@botpress/cli": "latest"
+  }
+}

@@ -1,0 +1,69 @@
+# Marrakech Auxiliaire — Bot WhatsApp Prise de Rendez-vous
+# Déployable sur Botpress via GitHub
+
+bot:
+  name: "Marrakech Auxiliaire Bot"
+  description: "Assistant prise de rendez-vous nettoyage professionnel Marrakech"
+  language: fr
+  timezone: "Africa/Casablanca"
+
+contact:
+  whatsapp: "+212675724600"
+  company: "Marrakech Auxiliaire"
+  zones:
+    - "Marrakech centre"
+    - "Guéliz"
+    - "Hivernage"
+    - "Palmeraie"
+    - "Route de Casablanca"
+    - "Autres zones sur demande"
+
+availability:
+  monday: "08:00-20:00"
+  tuesday: "08:00-20:00"
+  wednesday: "08:00-20:00"
+  thursday: "08:00-20:00"
+  friday: "08:00-20:00"
+  saturday: "08:00-20:00"
+  sunday: "Sur rendez-vous uniquement"
+
+services:
+  - name: "Nettoyage fin chantier"
+    description: "Nettoyage complet après construction ou rénovation. Élimination des poussières, débris et résidus de chantier."
+    duration: 120
+    price: "À partir de 500 MAD"
+
+  - name: "Nettoyage bureaux"
+    description: "Nettoyage professionnel de vos espaces de travail. Sols, surfaces, sanitaires et zones communes."
+    duration: 90
+    price: "À partir de 400 MAD"
+
+  - name: "Nettoyage après travaux"
+    description: "Remise en état complète après travaux. Élimination traces de peinture, plâtre et poussières fines."
+    duration: 120
+    price: "À partir de 5 MAD/m²"
+
+  - name: "Nettoyage vitres"
+    description: "Nettoyage intérieur et extérieur de toutes vos vitres. Résultat brillant et sans traces garanti."
+    duration: 60
+    price: "À partir de 200 MAD"
+
+  - name: "Nettoyage canapés et moquettes"
+    description: "Nettoyage en profondeur. Élimination des taches, odeurs et allergènes. Tissus rafraîchis."
+    duration: 60
+    price: "À partir de 150 MAD"
+
+  - name: "Nettoyage tapis"
+    description: "Nettoyage professionnel tous types de tapis. Élimination des saletés et taches incrustées."
+    duration: 45
+    price: "À partir de 50 MAD"
+
+  - name: "Traitement des sols"
+    description: "Cristallisation, ponçage et décapage de tous types de sols. Restitution de l'éclat et brillance."
+    duration: 90
+    price: "À partir de 25 MAD/m²"
+
+  - name: "Désinsectisation / Dératisation"
+    description: "Traitement professionnel contre insectes et nuisibles. Produits homologués. Intervention rapide."
+    duration: 60
+    price: "Sur devis"
